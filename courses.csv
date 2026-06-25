@@ -1,0 +1,17 @@
+CourseID,CourseName,Credits,Prerequisite,Weight
+201,Programming Fundamentals,4,0,0
+202,Data Structures,4,201,2
+203,Algorithms,4,202,3
+204,Database Systems,3,202,1
+205,Operating Systems,4,202,2
+206,Computer Networks,3,205,3
+207,Software Engineering,3,203,2
+208,Machine Learning,4,203,4
+209,Artificial Intelligence,4,208,2
+210,Cloud Computing,3,206,3
+215,PYTHON,4,0,4
+119,GERMAN,5,0,4
+118,ENGLISH,4,0,4
+117,C,3,0,0
+116,JAPANESE,5,0,0
+114,HIRAGANA,3,0,0
